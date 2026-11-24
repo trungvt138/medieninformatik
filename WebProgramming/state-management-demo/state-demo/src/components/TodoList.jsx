@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-// Folie 8: Arrays im State nie direkt ändern – immer eine neue Kopie
+// Folie 8
 export default function TodoList() {
   const [todos, setTodos] = useState([]);
   const [input, setInput] = useState("");
@@ -20,7 +20,7 @@ export default function TodoList() {
   }
 
   return (
-    <section>
+    <div className="card">
       <h2>Todos</h2>
       <input
         value={input}
@@ -43,6 +43,6 @@ export default function TodoList() {
         ))}
       </ul>
       {todos.length === 0 && <p className="muted">Noch keine Todos.</p>}
-    </section>
+    </div>
   );
 }

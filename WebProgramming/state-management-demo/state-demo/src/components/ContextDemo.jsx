@@ -1,13 +1,13 @@
 import { useTheme } from "../context/ThemeContext";
 
-// Folie 11–12: ThemeButton liegt tief im Baum – trotzdem keine Props nötig
+// Folie 11–12
 export default function ContextDemo() {
   return (
-    <section>
+    <div className="card">
       <h2>Context: Theme</h2>
-      <p className="muted">ContextDemo → Toolbar → ThemeButton (keine Props!)</p>
+      {/* <p className="muted">ContextDemo → Toolbar → ThemeButton (keine Props!)</p> */}
       <Toolbar />
-    </section>
+    </div>
   );
 }
 

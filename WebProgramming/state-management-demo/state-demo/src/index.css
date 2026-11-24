@@ -2,9 +2,9 @@ body { font-family: system-ui, sans-serif; font-size: 20px; margin: 0; }
 main { min-height: 100vh; padding: 2rem calc(50% - 380px); box-sizing: border-box; transition: background 0.3s, color 0.3s; }
 main.dark { background: #0f1729; color: #f8fafc; }
 main.light { background: #f8fafc; color: #0f1729; }
-section { border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
-main.dark section { background: #1e293b; }
-main.light section { background: #e2e8f0; }
+.card { border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+main.dark .card { background: #1e293b; }
+main.light .card { background: #e2e8f0; }
 h1 { color: #06b6d4; margin-top: 0; }
 h2 { margin-top: 0; }
 .muted { color: #94a3b8; font-size: 0.8em; }

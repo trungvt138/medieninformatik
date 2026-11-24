@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-// Folie 4: Counter mit useState
+// Folie 4
 export default function SimpleCounter() {
   const [count, setCount] = useState(0);
 
@@ -11,11 +11,11 @@ export default function SimpleCounter() {
   function reset() { setCount(0); }
 
   return (
-    <section>
+    <div className="card">
       <h2>Zähler: {count}</h2>
       <button type="button" onClick={increment}>+1</button>
       <button type="button" onClick={decrement}>-1</button>
       <button type="button" onClick={reset}>Reset</button>
-    </section>
+    </div>
   );
 }

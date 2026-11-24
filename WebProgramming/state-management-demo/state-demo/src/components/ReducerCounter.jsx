@@ -1,6 +1,6 @@
 import { useReducer } from "react";
 
-// Folie 14–15: Die Logik steht zentral im Reducer
+// Folie 14–15
 function reducer(state, action) {
   switch (action.type) {
     case "increment":
@@ -18,12 +18,12 @@ export default function ReducerCounter() {
   const [state, dispatch] = useReducer(reducer, { count: 0 });
 
   return (
-    <section>
+    <div className="card">
       <h2>Counter mit useReducer</h2>
       <p className="zahl">{state.count}</p>
       <button type="button" onClick={() => dispatch({ type: "increment" })}>+</button>
       <button type="button" onClick={() => dispatch({ type: "decrement" })}>-</button>
       <button type="button" onClick={() => dispatch({ type: "reset" })}>Reset</button>
-    </section>
+    </div>
   );
 }
