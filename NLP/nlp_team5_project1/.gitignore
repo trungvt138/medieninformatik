@@ -1,0 +1,8 @@
+# Course data from Teams (General/project-1/epds) - not redistributed
+epds/
+
+# Generated files
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+!**/findings.csv
