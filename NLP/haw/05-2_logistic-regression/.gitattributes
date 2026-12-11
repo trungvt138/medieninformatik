@@ -1,0 +1,3 @@
+# Keep the course review texts byte-for-byte identical across platforms.
+data/imdb/**/*.txt -text -whitespace
+data/imdb_imbalanced/*.csv -text -whitespace
